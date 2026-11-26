@@ -1,0 +1,74 @@
+{
+  "titulo": "Mermelada de fresa: conservación de fruta con azúcar",
+  "procedimiento": [
+    "Desinfectar 500 g de fresas y cortarlas a la mitad.",
+    "Agregar 350 g de azúcar y 15 ml de zumo de limón.",
+    "Mezclar los ingredientes.",
+    "Refrigerar durante 12 horas.",
+    "Cocinar la mezcla durante aproximadamente 40 minutos.",
+    "Dejar enfriar y colocar en un envase de vidrio.",
+    "Resultado registrado: 400 g de mermelada."
+  ],
+  "etapas": [
+    {
+      "id": "antes",
+      "nombre": "Antes",
+      "descripcion": "Preparación de los ingredientes.",
+      "fotos": [
+        {
+          "archivo": "imgfresas-antes.jpg",
+          "pie": "Fresas antes del procedimiento"
+        },
+        {
+          "archivo": "imgfresas-mezcla.jpg.jpeg",
+          "pie": "Fresas con azúcar añadida"
+        }
+      ],
+      "observaciones": [
+        "Las fresas presentan color rojo.",
+        "La fruta tiene una textura firme."
+      ],
+      "resultados": "Ingredientes preparados para iniciar el experimento."
+    },
+    {
+      "id": "durante",
+      "nombre": "Durante",
+      "descripcion": "Proceso de cocción.",
+      "fotos": [
+        {
+          "archivo": "imgfresas-durante.jpg.jpeg",
+          "pie": "Mezcla durante la cocción"
+        },
+        {
+          "archivo": "imgfresas-cambio.jpg.jpeg",
+          "pie": "Cambio de consistencia"
+        }
+      ],
+      "observaciones": [
+        "La fruta comienza a ablandarse.",
+        "La mezcla adquiere una consistencia más espesa."
+      ],
+      "resultados": "La mezcla presenta cambios de textura y consistencia."
+    },
+    {
+      "id": "despues",
+      "nombre": "Después",
+      "descripcion": "Producto obtenido.",
+      "fotos": [
+        {
+          "archivo": "imgfresas-terminada.jpg.jpeg",
+          "pie": "Mermelada terminada"
+        },
+        {
+          "archivo": "imgfresas-final.jpg.jpeg",
+          "pie": "Producto envasado"
+        }
+      ],
+      "observaciones": [
+        "La mezcla presenta consistencia espesa.",
+        "El producto fue colocado en un envase."
+      ],
+      "resultados": "Se registró un resultado final de 400 g de mermelada."
+    }
+  ]
+}
